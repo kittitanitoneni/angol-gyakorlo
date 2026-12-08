@@ -1,9 +1,10 @@
 [
-  { "title": "Magyarország részei 02" },
-  { "hu1": "", "hu2": "Alföld", "pic1": "Magyarorszag_Alfold.png"},
-  { "hu1": "", "hu2": "Kisalföld", "pic1": "Magyarorszag_Kisalfold.png"},
-  { "hu1": "", "hu2": "Alpokalja", "pic1": "Magyarorszag_Alpokalja.png"},
-  { "hu1": "", "hu2": "Dunántúli-dombvidék", "pic1": "Magyarorszag_Dunantuli-dombvidek.png"},
-  { "hu1": "", "hu2": "Dunántúli-középhegység", "pic1": "Magyarorszag_Dunantuli-kozephegyseg.png"},
-  { "hu1": "", "hu2": "Északi-középhegység", "pic1": "Magyarorszag_Eszaki-kozephegyseg.png"}
+  { "title": "Magyarország szomszédai" },
+  { "hu1": "", "hu2": "Ukrajna", "pic1": "Magyarorszag_Ukrajna_00.png", "pic2": "Magyarorszag_Ukrajna_01.png"},
+  { "hu1": "", "hu2": "Szlovénia", "pic1": "Magyarorszag_Szlovenia_00.png", "pic2": "Magyarorszag_Szlovenia_01.png"},
+  { "hu1": "", "hu2": "Szlovákia", "pic1": "Magyarorszag_Szlovakia_00.png", "pic2": "Magyarorszag_Szlovakia_01.png"},
+  { "hu1": "", "hu2": "Szerbia", "pic1": "Magyarorszag_Szerbia_00.png", "pic2": "Magyarorszag_Szerbia_01.png"},
+  { "hu1": "", "hu2": "Románia", "pic1": "Magyarorszag_Romania_00.png", "pic2": "Magyarorszag_Romania_01.png"},
+  { "hu1": "", "hu2": "Horvátország", "pic1": "Magyarorszag_Horvatorszag_00.png", "pic2": "Magyarorszag_Horvatorszag_01.png"},
+  { "hu1": "", "hu2": "Ausztria", "pic1": "Magyarorszag_Ausztria_00.png", "pic2": "Magyarorszag_Ausztria_01.png"},
 ]
