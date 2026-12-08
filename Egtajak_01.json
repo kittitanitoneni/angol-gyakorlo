@@ -1,0 +1,11 @@
+[
+  { "title": "Egtajak" },
+  { "hu1": "", "hu2": "észak", "pic1": "Egtajak_eszak_00.png", "pic2": "Egtajak_eszak_01.png"},
+  { "hu1": "", "hu2": "északkelet", "pic1": "Egtajak_eszakkelet_00.png", "pic2": "Egtajak_eszakkelet_01.png"},
+  { "hu1": "", "hu2": "kelet", "pic1": "Egtajak_kelet_00.png", "pic2": "Egtajak_kelet_01.png"},
+  { "hu1": "", "hu2": "délkelet", "pic1": "Egtajak_delkelet_00.png", "pic2": "Egtajak_delkelet_01.png"},
+  { "hu1": "", "hu2": "dél", "pic1": "Egtajak_del_00.png", "pic2": "del.png"},
+  { "hu1": "", "hu2": "délnyugat", "pic1": "Egtajak_delnyugat_00.png", "pic2": "Egtajak_delnyugat_01.png"},
+  { "hu1": "", "hu2": "nyugat", "pic1": "Egtajak_nyugat_00.png", "pic2": "Egtajak_nyugat_01.png"},
+  { "hu1": "", "hu2": "északnyugat", "pic1": "Egtajak_eszaknyugat_00.png", "pic2": "Egtajak_eszaknyugat_01.png"}
+]
