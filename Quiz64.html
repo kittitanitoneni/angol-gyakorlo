@@ -138,13 +138,13 @@
 
 <script>
 const jsonUrls = [
-    "https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Angol_Fecskefiokak_E_4osztaly_005.json",
+    "https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Angol_Fecskefiokak_E_4osztaly_004.json",
     "https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Angol_Fecskefiokak_J_4osztaly_001.json",
     "https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Angol_Korabbi4osztaly_001.json",
-	"https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Szamok.json",
-	"https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Egtajak_01.json",
-    "https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Magyarorszag_01.json",
-	"https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Magyarorszag_02.json",    
+    "https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Szamok.json",
+    "https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Egtajak_01.json",
+    "https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Magyarorszag_01b.json",
+    "https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Magyarorszag_02.json",
     "https://raw.githubusercontent.com/kittitanitoneni/angol-gyakorlo/refs/heads/main/Start01.json"
 ];
 let loadedVocabs = []; 
@@ -222,6 +222,18 @@ const voiceRetryInterval = setInterval(() => {
     if (document.getElementById('voice-select-en').options.length === 0) loadVoices();
     else clearInterval(voiceRetryInterval);
 }, 500);
+
+// ÚJ: Felolvasandó szöveg kiválasztása ("<key> voice" előnyben részesítése, ha létezik és nem üres)
+function getSpeechText(item, key) {
+    const voiceKey = `${key} voice`;
+    if (item[voiceKey] !== undefined && item[voiceKey] !== null && String(item[voiceKey]).trim() !== "") {
+        return String(item[voiceKey]);
+    }
+    if (item[key] !== undefined && item[key] !== null) {
+        return String(item[key]);
+    }
+    return "";
+}
 
 function speak(text, lang, callback) {
     if (!text || text.trim() === "") {
@@ -517,9 +529,10 @@ function showQuestion() {
     
     renderQBox(word.pic1);
     
+    const qSpeech = getSpeechText(word, qKey);
     qBox.onclick = () => {
-        if (word[qKey] && word[qKey].trim() !== "") {
-            speak(word[qKey], qLang);
+        if (qSpeech.trim() !== "") {
+            speak(qSpeech, qLang);
         }
     };
     
@@ -529,8 +542,8 @@ function showQuestion() {
     };
     updateScoreInfo(); 
     
-    if (word[qKey] && word[qKey].trim() !== "") {
-        speak(word[qKey], qLang);
+    if (qSpeech.trim() !== "") {
+        speak(qSpeech, qLang);
     }
 
     let optsObjs = [word];
@@ -563,7 +576,7 @@ function showQuestion() {
                     
                     if (word.pic2) renderQBox(word.pic2);
                     
-                    speak(word[aKey], aLang);
+                    speak(getSpeechText(word, aKey), aLang);
                     
                     const allBtns = container.querySelectorAll('.option-btn');
                     allBtns.forEach((b, idx) => {
@@ -612,9 +625,10 @@ function showQuestion() {
                     currentIndex++;
                     showQuestion();
                 } else {
-                    speak(optWord[aKey], aLang, () => {
-                        if (optWord[qKey] && optWord[qKey].trim() !== "") {
-                            speak(optWord[qKey], qLang);
+                    speak(getSpeechText(optWord, aKey), aLang, () => {
+                        const optQSpeech = getSpeechText(optWord, qKey);
+                        if (optQSpeech.trim() !== "") {
+                            speak(optQSpeech, qLang);
                         }
                     });
                 }
@@ -628,10 +642,10 @@ function showQuestion() {
                     waitingForNext = true; 
                     btn.innerHTML = formatBtnContent(word, aKey, { showArrow: true });
                     renderQBox(word.pic2);
-                    speak(optWord[aKey], aLang);
+                    speak(getSpeechText(optWord, aKey), aLang);
                 } else {
                     isTransitioning = true; 
-                    speak(optWord[aKey], aLang, () => { setTimeout(() => { currentIndex++; showQuestion(); }, 300); });
+                    speak(getSpeechText(optWord, aKey), aLang, () => { setTimeout(() => { currentIndex++; showQuestion(); }, 300); });
                 }
             } 
             else if (!btn.classList.contains('wrong')) {
@@ -642,9 +656,10 @@ function showQuestion() {
                 btn.innerHTML = formatBtnContent(optWord, aKey, { meaning: optWord[qKey] });
             } 
             else {
-                speak(optWord[aKey], aLang, () => {
-                    if (optWord[qKey] && optWord[qKey].trim() !== "") {
-                        speak(optWord[qKey], qLang);
+                speak(getSpeechText(optWord, aKey), aLang, () => {
+                    const optQSpeech = getSpeechText(optWord, qKey);
+                    if (optQSpeech.trim() !== "") {
+                        speak(optQSpeech, qLang);
                     }
                 });
             }
