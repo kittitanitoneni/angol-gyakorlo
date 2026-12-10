@@ -1,0 +1,14 @@
+[
+  { "title": "Magyarország városai" },
+  { "hu1": "Az Alföld jelentős városai:", "hu2": "Székesfehérvár, Szeged, Debrecen" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v_alfold.jpeg"},
+  { "hu1": "A Kisalföld jelentős városai:", "hu2": "Győr, Mosonmagyaróvár, Komárom" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v_kisalfold.jpeg"},
+  { "hu1": "Alpokalja jelentős városai:", "hu2": "Sopron, Kőszeg, Szombathely" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v_alpokalja.jpeg"},
+  { "hu1": "A Dunántúli-dombvidék legnagyobb városa:", "hu2": "Pécs" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v_dunantuli-dombivek.jpeg"},
+  { "hu1": "A Dunántúli-középhegység jelentős városai:", "hu2": "Veszprém, Tatabánya, Esztergom" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v_dunantuli-kozephegyseg.jpeg"},
+  { "hu1": "Az Északi-középhegység jelentős városai:", "hu2": "Miskolc és Eger" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v_eszaki-kozephegyseg.jpeg"},  
+  { "hu1": "Alpokalja legmagasabb pontja:", "hu2": "Írott-kő (882 méter)" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v_alpokalja.jpeg"},
+  { "hu1": "A Dunántúli-dombvidék legmagasabb pontja:", "hu2": "Zengő (680 méter) a Mecsekben" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v_dunantuli-dombivek.jpeg"},
+  { "hu1": "A Dunántúli-középhegység legmagasabb pontja:", "hu2": "Pilis-tető" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v_dunantuli-kozephegyseg.jpeg"},
+  { "hu1": "Az Északi-középhegység legmagasabb pontja:", "hu2": "Kékes (1014 méter) a Mátrában" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v_eszaki-kozephegyseg.jpeg"},
+  { "hu1": "Magyarország legnagyobb szigete:", "hu2": "Szigetköz" , "pic1": "Magyarorszag_v00.jpeg", "pic2": "Magyarorszag_v01.jpeg"}
+]
